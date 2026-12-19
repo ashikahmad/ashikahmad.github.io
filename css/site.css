@@ -863,3 +863,12 @@ body { transition: background 0.25s, color 0.25s; }
   :root:not([data-theme="light"]) .theme-toggle .icon-sun { display: block; }
   :root:not([data-theme="light"]) .theme-toggle .icon-moon { display: none; }
 }
+
+/* logos with separate light and dark files follow the page theme, toggle included */
+.work-logo.on-dark { display: none; }
+:root[data-theme="dark"] .work-logo.on-light { display: none; }
+:root[data-theme="dark"] .work-logo.on-dark { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .work-logo.on-light { display: none; }
+  :root:not([data-theme="light"]) .work-logo.on-dark { display: block; }
+}
