@@ -456,8 +456,8 @@ section {
 
 .skills-two-col {
   display: grid;
-  grid-template-columns: 1fr 3fr;
-  gap: 3rem;
+  grid-template-columns: 1fr 2fr;
+  gap: 4rem;
   margin-top: 1rem;
   align-items: start;
 }
@@ -471,8 +471,8 @@ section {
 }
 .skills-right {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.75rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
 }
 .skill-group-title {
   font-size: 10px;
@@ -787,6 +787,9 @@ a { color: inherit; }
   #work, #skills, #about, #contact { padding-left: 1.5rem; padding-right: 1.5rem; }
   .work-card { min-height: 0; padding: 1.5rem; }
   .footer-inner { flex-direction: column; gap: 6px; align-items: flex-start; }
+}
+@media (max-width: 560px) {
+  .skills-right { grid-template-columns: 1fr; gap: 2rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
